@@ -1,9 +1,9 @@
 # WAD Project
-Name:  <br>
-Module Group: <br>
+Name: Tessa Lee Xin Hui <br>
+Module Group: L2 <br>
 <br> 
 ## Project Title
-Please give a meaningful name for your application. <br>
+EventPass. <br>
 <br> 
 ## Key Features
 List ***all features*** of your application.<br>
