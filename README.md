@@ -14,10 +14,10 @@ EventPass. <br>
 6. Cancel a booking, with the first waiting attendee promoted automatically
 7. View an event's waitlist in queue order.<br>
 <br> 
-## External APIs[^1] that you would like to use
+## External APIs[^1] that you would like to use <br>
 OneMap for venue locations and Data.gov.sg for weather<br>
 <br> 
-## External node modules[^1] that you would like to use
+## External node modules[^1] that you would like to use <br>
 First external node module would be qrcode to generate a scannable QR code for each booking confirmation. Second external node module would be express-validator to check request data before it reaches the database.<br>
 <br>
 ## References
