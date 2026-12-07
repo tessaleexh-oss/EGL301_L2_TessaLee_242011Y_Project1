@@ -7,8 +7,8 @@ const bookingSchema = mongoose.Schema({
     attendeeName: String,
     attendeeEmail: String,
     confirmationCode: {type: String, unique: true},
-    // Status -> Confirmed or Cancelled
-    status: {type: String, default: "Confirmed"}
-});
+    // Status -> confirmed or cancelled
+    status: {type: String, default: "confirmed"}
+}, {timestamps: true});
 
 module.exports = mongoose.model('bookings', bookingSchema);

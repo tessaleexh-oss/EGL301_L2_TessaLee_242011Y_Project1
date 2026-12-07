@@ -5,8 +5,8 @@ const waitlistSchema = mongoose.Schema({
     tier: String,
     attendeeName: String,
     attendeeEmail: String,
-    // Status -> Waiting or Promoted
-    status: {type: String, default: "Waiting"},
-});
+    // Status -> waiting or promoted
+    status: {type: String, default: "waiting"}
+}, {timestamps: true});
 
 module.exports = mongoose.model('waitlists', waitlistSchema);
